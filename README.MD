@@ -24,6 +24,12 @@ Nosso sistema simula a inteligência de um coordenador de Helpdesk (Suporte de T
 
 ---
 
+#Resultado 
+
+<img src="img/Resultado.png" alt="Print da Tela" style="max-width: 100%;">
+
+---
+
 ## Dependências e Instalação
 
 As seguintes bibliotecas são necessárias para rodar o projeto:
@@ -39,8 +45,4 @@ As seguintes bibliotecas são necessárias para rodar o projeto:
 Abra o terminal do seu ambiente e execute o comando abaixo para instalar tudo o que é necessário de uma vez só:
 
 ```powershell
-py -m pip install pandas numpy scikit-learn scikit-fuzzy nltk networkx packaging'''
-
-#Resultado 
-
-<img src="img/Resultado.png" alt="Print da Tela" style="max-width: 100%;">
+py -m pip install pandas numpy scikit-learn scikit-fuzzy nltk networkx packaging
