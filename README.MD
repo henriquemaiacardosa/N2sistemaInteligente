@@ -26,7 +26,7 @@ Nosso sistema simula a inteligência de um coordenador de Helpdesk (Suporte de T
 
 #Resultado 
 
-<img src="img/Resultado.png" alt="Print da Tela" style="max-width: 100%;">
+<img src="Resultado/Resultado.png" alt="Print da Tela" style="max-width: 100%;">
 
 ---
 
