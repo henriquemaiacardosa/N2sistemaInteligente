@@ -40,3 +40,7 @@ Abra o terminal do seu ambiente e execute o comando abaixo para instalar tudo o 
 
 ```powershell
 py -m pip install pandas numpy scikit-learn scikit-fuzzy nltk networkx packaging
+
+#Resultado 
+
+<img src="img/Resultado.png" alt="Print da Tela" style="max-width: 100%;">
