@@ -39,7 +39,7 @@ As seguintes bibliotecas são necessárias para rodar o projeto:
 Abra o terminal do seu ambiente e execute o comando abaixo para instalar tudo o que é necessário de uma vez só:
 
 ```powershell
-py -m pip install pandas numpy scikit-learn scikit-fuzzy nltk networkx packaging
+py -m pip install pandas numpy scikit-learn scikit-fuzzy nltk networkx packaging'''
 
 #Resultado 
 
